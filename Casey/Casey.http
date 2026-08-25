@@ -1,6 +1,29 @@
-@Casey_HostAddress = http://localhost:5133
+@Casey_HostAddress = http://localhost:5100
 
-GET {{Casey_HostAddress}}/weatherforecast/
+### Part A — Casey's store & fuel prices (the four assignment locations)
+GET {{Casey_HostAddress}}/Casey?city=Springdale&state=AR&zip=72764
 Accept: application/json
+
+###
+GET {{Casey_HostAddress}}/Casey?city=Cedar Rapids&state=IA&zip=52404-5025
+Accept: application/json
+
+###
+GET {{Casey_HostAddress}}/Casey?city=Hinckley&state=IL&zip=60520
+Accept: application/json
+
+###
+GET {{Casey_HostAddress}}/Casey?city=Cimarron&state=KS&zip=67835
+Accept: application/json
+
+### Same request, downloaded as the CASEYS_TEMPLATE deliverable
+GET {{Casey_HostAddress}}/Casey?city=Springdale&state=AR&zip=72764&format=csv
+
+### Part B — Hotel room availability & pricing for one stay window
+GET {{Casey_HostAddress}}/Hotel?arrivalDate=2026-09-01&departureDate=2026-09-04
+Accept: application/json
+
+### Same request as CSV
+GET {{Casey_HostAddress}}/Hotel?arrivalDate=2026-09-03&departureDate=2026-09-04&format=csv
 
 ###
